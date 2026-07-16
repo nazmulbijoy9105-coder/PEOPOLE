@@ -1,0 +1,6 @@
+{
+  "name": "Earth Solutions",
+  "description": "AI-powered education & visa consultancy platform for Bangladeshi students studying abroad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
